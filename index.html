@@ -6,6 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tour Of DOM</title>
     <style>
+        .bg-red {
+            background-color: red;
+        }
+
+        .bold {
+            font-weight: 700;
+        }
+
+        .big {
+            font-size: 3em;
+        }
+
         h1 {
             color: aqua;
         }
@@ -21,7 +33,7 @@
     <header>
         <h1>This is my header no banner</h1>
     </header>
-    <main>
+    <main id="main-container">
         <section id="old-dhaka" class="songs">
             <h1>Welcome to my DOM</h1>
             <p>Lorem, ipsum dolor sit <span>oli goli</span> amet consectetur <span>gura guri</span> adipisicing elit.
@@ -34,6 +46,7 @@
                 <li>Dom day day baba</li>
             </ul>
         </section>
+
         <section class="food">
             <h1 id="food-title"> Food I loves</h1>
             <ul>
@@ -44,6 +57,16 @@
                 <li class="forigen">BUrger</li>
                 <li class="forigen">Pizza</li>
                 <li class="forigen">Pasta</li>
+            </ul>
+        </section>
+
+        <section id="players-container">
+            <h1>Players</h1>
+            <ul id="player-list">
+                <li>Messi</li>
+                <li>Pele</li>
+                <li>Ronaldo</li>
+                <li>Naymar</li>
             </ul>
         </section>
     </main>
@@ -85,21 +108,28 @@
 
         // get by classname 
         const foreignFood = document.getElementsByClassName("forigen");
-        console.log(foreignFood)
+        // console.log(foreignFood)
         for (const element of foreignFood) {
-            console.log(element)
+            // console.log(element)
         }
 
 
         // querySelectorAll 
         const spanElments = document.querySelectorAll("#old-dhaka p span")
         for (const span of spanElments) {
-            console.log(span.innerText)
+            // console.log(span.innerText)
         }
+
+
+
+
 
     </script>
 
     <script src="./js/hello.js"></script>
+    <script src="./js/cassInJs.js"></script>
+    <script src="./js/child.js"></script>
+    <script src="./js/append.js"></script>
 </body>
 
 </html>
