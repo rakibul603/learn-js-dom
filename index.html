@@ -1,34 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tour Of DOM</title>
     <style>
-        h1{
+        h1 {
             color: aqua;
+        }
+
+        #food-title {
+            color: green;
         }
     </style>
     <link rel="stylesheet" href="./styles/style.css">
 </head>
+
 <body>
     <header>
         <h1>This is my header no banner</h1>
     </header>
     <main>
-        <h1>Welcome to my DOM</h1>
-        <ul>
-            <li>Shafayet</li>
-            <li>Bonobash</li>
-            <li>Jalali set</li>
-        </ul>
+        <section id="old-dhaka" class="songs">
+            <h1>Welcome to my DOM</h1>
+            <p>Lorem, ipsum dolor sit <span>oli goli</span> amet consectetur <span>gura guri</span> adipisicing elit.
+                Voluptates, esse.</p>
+            <h1>Lorem ipsum <span>some text</span> sit amet.</h1>
+            <ul>
+                <li>Shafayet</li>
+                <li id="band-name">Bonobash</li>
+                <li class="forigen">Jalali set</li>
+                <li>Dom day day baba</li>
+            </ul>
+        </section>
+        <section class="food">
+            <h1 id="food-title"> Food I loves</h1>
+            <ul>
+                <li>Rice</li>
+                <li>Potato</li>
+                <li>Fish</li>
+                <li>Lentils</li>
+                <li class="forigen">BUrger</li>
+                <li class="forigen">Pizza</li>
+                <li class="forigen">Pasta</li>
+            </ul>
+        </section>
     </main>
 
     <script>
-        console.log('hello from js');
-        console.log('hello bolay cholay gayla')
+        // console.log('hello from js');
+        // console.log('hello bolay cholay gayla')
+
+        const student = {
+            name: "abul mai",
+            id: 121,
+            study: function (subject) {
+                console.log('study of', subject)
+            }
+        }
+
+        const liCollection = document.getElementsByTagName("li");
+        // console.log(liCollection)
+
+        for (const li of liCollection) {
+            // console.log(li.innerHTML)
+        }
+
+        // all h1 tags
+        const allHeadding = document.getElementsByTagName("h1");
+        // console.log(allHeadding)
+        for (const h1 of allHeadding) {
+            // console.log(h1.innerText)
+        }
+
+
+        // get by Id 
+        const foodTitleh1 = document.getElementById("food-title");
+        // console.log(foodTitleh1)
+        foodTitleh1.innerText = "food i Love to eat me"
+
+        const bandName = document.getElementById("band-name");
+        bandName.innerText = "Rakib";
+
+        // get by classname 
+        const foreignFood = document.getElementsByClassName("forigen");
+        console.log(foreignFood)
+        for (const element of foreignFood) {
+            console.log(element)
+        }
+
+
+        // querySelectorAll 
+        const spanElments = document.querySelectorAll("#old-dhaka p span")
+        for (const span of spanElments) {
+            console.log(span.innerText)
+        }
+
     </script>
 
     <script src="./js/hello.js"></script>
 </body>
+
 </html>
